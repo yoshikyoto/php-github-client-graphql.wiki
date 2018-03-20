@@ -1,7 +1,8 @@
 GraphQL seems to use Guzzle Client for HTTP request:)
 
+### compose.json
+
 ```
-$ cat composer.json
 {
     "autoload": {
         "spr-4": {
@@ -12,7 +13,11 @@ $ cat composer.json
         "euautomation/graphql-client": "0.2"
     }
 }
+```
 
+### composer install log
+
+```
 $ composer install
 Loading composer repositories with package information
 Updating dependencies (including require-dev)
